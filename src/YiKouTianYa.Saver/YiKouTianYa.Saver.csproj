@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    AI最不可替代的关系 动态桌面（挂在 Windows 桌面壁纸层 WorkerW）
+    - .NET Framework 4.8 + WPF：Win10/11 自带运行时，程序本体只有几十 KB
+    - 图片/视频播放走 WPF（视频用系统 Media Foundation，MP4 / H.264 最稳）
+    - 版本号与 installer\YikouTianya.iss 的 MyAppVersion 保持一致
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>YiKouTianYa.Desktop</AssemblyName>
+    <RootNamespace>YiKouTianYa.Saver</RootNamespace>
+    <Version>1.1.35-open</Version>
+    <AssemblyVersion>1.1.35.0</AssemblyVersion>
+    <FileVersion>1.1.35.0</FileVersion>
+    <Product>AI最不可替代的关系</Product>
+    <AssemblyTitle>AI最不可替代的关系 动态桌面</AssemblyTitle>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\app.png" />
+    <Resource Include="Assets\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,35 @@
+# 构建产物
+bin/
+obj/
+dist/
+installer/Output/
+*.exe
+*.zip
+*.tar.gz
+*.nupkg
+
+# IDE / 本机配置
+.vs/
+*.user
+*.suo
+*.log
+.env
+.env.*
+
+# 证书与签名私钥
+certs/
+*.pfx
+*.p12
+*.cer
+
+# 备份与临时文件
+backup/
+*.bak
+*.bak2_*
+*.tmp
+
+# 素材：只保留映射 JSON 与动作清单，人物图片/视频不入库
+assets/videos/*
+!assets/videos/gaze_map.json
+!assets/videos/actions.json
+!assets/videos/action_frames.csv

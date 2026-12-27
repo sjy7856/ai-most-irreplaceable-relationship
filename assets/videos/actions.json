@@ -1,0 +1,353 @@
+{
+  "characterOffsetX": 0.06,
+  "dragZoneSwitch": false,
+  "screenLayout": {
+    "mode": "left-center-right",
+    "splits": [
+      0.33,
+      0.67
+    ]
+  },
+  "idleStatic": "think_seq/托腮_12_托腮主画面.png",
+  "startup": [
+    "wave_seq/摆手_01_手从身侧抬起.png",
+    "wave_seq/摆手_02_抬手.png",
+    "wave_seq/摆手_03_摆手左.png",
+    "wave_seq/摆手_04_摆手主画面.png",
+    "wave_seq/摆手_05_摆手右.png",
+    "wave_seq/摆手_06_手从脸侧放下.png",
+    "wave_seq/摆手_07_手放下.png",
+    "wave_seq/摆手_08_双手抬起.png",
+    "wave_seq/摆手_09_手抬至胸前.png",
+    "wave_seq/摆手_10_抬向脸侧.png",
+    "wave_seq/摆手_11_手靠近下巴.png",
+    "wave_seq/摆手_12_手移向下巴.png",
+    "think_seq/托腮_03_轻托.png"
+  ],
+  "idleActions": [
+    {
+      "name": "伸懒腰",
+      "frames": [
+        "stretch_seq/伸懒腰_01_收回手准备.png",
+        "stretch_seq/伸懒腰_02_抬手.png",
+        "stretch_seq/伸懒腰_03_双臂开始上举.png",
+        "stretch_seq/伸懒腰_04_双臂半举.png",
+        "stretch_seq/伸懒腰_05_双臂继续上举.png",
+        "stretch_seq/伸懒腰_06_伸展.png",
+        "stretch_seq/伸懒腰_07_伸展顶点.png",
+        "stretch_seq/伸懒腰_08_保持.png",
+        "stretch_seq/伸懒腰_09_双臂开始下落.png",
+        "stretch_seq/伸懒腰_10_双臂下落.png",
+        "stretch_seq/伸懒腰_11_放松.png",
+        "stretch_seq/伸懒腰_12_双手抬向胸前.png",
+        "stretch_seq/伸懒腰_13_手抬至胸前.png",
+        "stretch_seq/伸懒腰_14_手靠近下巴.png"
+      ],
+      "next": "托腮",
+      "durationMs": 5720,
+      "frameHolds": {
+        "stretch_seq/伸懒腰_01_收回手准备.png": 200,
+        "stretch_seq/伸懒腰_02_抬手.png": 200,
+        "stretch_seq/伸懒腰_03_双臂开始上举.png": 200,
+        "stretch_seq/伸懒腰_04_双臂半举.png": 200,
+        "stretch_seq/伸懒腰_05_双臂继续上举.png": 200,
+        "stretch_seq/伸懒腰_06_伸展.png": 240,
+        "stretch_seq/伸懒腰_07_伸展顶点.png": 240,
+        "stretch_seq/伸懒腰_08_保持.png": 320,
+        "stretch_seq/伸懒腰_09_双臂开始下落.png": 480,
+        "stretch_seq/伸懒腰_10_双臂下落.png": 600,
+        "stretch_seq/伸懒腰_11_放松.png": 1200,
+        "stretch_seq/伸懒腰_12_双手抬向胸前.png": 600,
+        "stretch_seq/伸懒腰_13_手抬至胸前.png": 400,
+        "stretch_seq/伸懒腰_14_手靠近下巴.png": 640
+      }
+    },
+    {
+      "name": "待机组合",
+      "frames": [
+        "think_seq/托腮_01_手放下.png",
+        "01_待机_定妆.png",
+        "02_待机_浅笑.png",
+        "03_待机_垂眸.png",
+        "04_待机_平静.png",
+        "05_待机_文静.png",
+        "think_seq/托腮_02_抬手.png",
+        "think_seq/托腮_03_轻托.png",
+        "think_seq/托腮_04_托腮浅笑.png",
+        "think_seq/托腮_05_托腮平静.png",
+        "think_seq/托腮_06_托腮轻抿.png",
+        "think_seq/托腮_07_托腮垂眸.png",
+        "think_seq/托腮_08_托腮出神.png",
+        "think_seq/托腮_09_托腮歪头.png",
+        "think_seq/托腮_10_托腮轻笑.png",
+        "think_seq/托腮_11_托腮看向一侧.png",
+        "think_seq/托腮_12_托腮主画面.png"
+      ],
+      "randomPools": [
+        [
+          "01_待机_定妆.png",
+          "02_待机_浅笑.png",
+          "03_待机_垂眸.png",
+          "04_待机_平静.png",
+          "05_待机_文静.png"
+        ],
+        [
+          "think_seq/托腮_04_托腮浅笑.png",
+          "think_seq/托腮_05_托腮平静.png",
+          "think_seq/托腮_06_托腮轻抿.png",
+          "think_seq/托腮_07_托腮垂眸.png",
+          "think_seq/托腮_08_托腮出神.png",
+          "think_seq/托腮_09_托腮歪头.png",
+          "think_seq/托腮_10_托腮轻笑.png",
+          "think_seq/托腮_11_托腮看向一侧.png"
+        ]
+      ],
+      "durationMs": 15000
+    },
+    {
+      "name": "托腮",
+      "frames": [
+        "think_seq/托腮_01_手放下.png",
+        "think_seq/托腮_02_抬手.png",
+        "think_seq/托腮_03_轻托.png",
+        "think_seq/托腮_04_托腮浅笑.png",
+        "think_seq/托腮_05_托腮平静.png",
+        "think_seq/托腮_06_托腮轻抿.png",
+        "think_seq/托腮_07_托腮垂眸.png",
+        "think_seq/托腮_08_托腮出神.png",
+        "think_seq/托腮_09_托腮歪头.png",
+        "think_seq/托腮_10_托腮轻笑.png",
+        "think_seq/托腮_11_托腮看向一侧.png",
+        "think_seq/托腮_12_托腮主画面.png"
+      ],
+      "randomPools": [
+        [
+          "think_seq/托腮_04_托腮浅笑.png",
+          "think_seq/托腮_05_托腮平静.png",
+          "think_seq/托腮_06_托腮轻抿.png",
+          "think_seq/托腮_07_托腮垂眸.png",
+          "think_seq/托腮_08_托腮出神.png",
+          "think_seq/托腮_09_托腮歪头.png",
+          "think_seq/托腮_10_托腮轻笑.png",
+          "think_seq/托腮_11_托腮看向一侧.png"
+        ]
+      ],
+      "durationMs": 6000
+    },
+    {
+      "name": "击掌",
+      "manualOnly": true,
+      "frames": [
+        "clap_seq/击掌_01_双手抬向胸前.png",
+        "clap_seq/击掌_02_胸前合十.png",
+        "clap_seq/击掌_03_双手分开.png",
+        "clap_seq/击掌_04_胸前击掌.png",
+        "clap_seq/击掌_05_双手放下.png"
+      ],
+      "frameHolds": {
+        "clap_seq/击掌_01_双手抬向胸前.png": 720,
+        "clap_seq/击掌_02_胸前合十.png": 1000,
+        "clap_seq/击掌_03_双手分开.png": 520,
+        "clap_seq/击掌_04_胸前击掌.png": 800,
+        "clap_seq/击掌_05_双手放下.png": 920
+      },
+      "durationMs": 3960
+    },
+    {
+      "name": "咳嗽",
+      "manualOnly": true,
+      "frames": [
+        "cough_seq/咳嗽_01_抬手到嘴边.png",
+        "cough_seq/咳嗽_02_第一次咳嗽.png",
+        "cough_seq/咳嗽_03_第二次咳嗽.png",
+        "cough_seq/咳嗽_04_回气.png",
+        "cough_seq/咳嗽_05_放下手恢复.png"
+      ],
+      "frameHolds": {
+        "cough_seq/咳嗽_01_抬手到嘴边.png": 440,
+        "cough_seq/咳嗽_02_第一次咳嗽.png": 200,
+        "cough_seq/咳嗽_03_第二次咳嗽.png": 480,
+        "cough_seq/咳嗽_04_回气.png": 520,
+        "cough_seq/咳嗽_05_放下手恢复.png": 560
+      },
+      "durationMs": 2200
+    },
+    {
+      "name": "休息",
+      "manualOnly": true,
+      "frames": [
+        "clap_seq/击掌_01_双手抬向胸前.png",
+        "clap_seq/击掌_02_胸前合十.png",
+        "clap_seq/击掌_03_双手分开.png",
+        "clap_seq/击掌_04_胸前击掌.png",
+        "clap_seq/击掌_05_双手放下.png",
+        "cough_seq/咳嗽_01_抬手到嘴边.png",
+        "cough_seq/咳嗽_02_第一次咳嗽.png",
+        "cough_seq/咳嗽_03_第二次咳嗽.png",
+        "cough_seq/咳嗽_04_回气.png",
+        "cough_seq/咳嗽_05_放下手恢复.png",
+        "stretch_seq/伸懒腰_01_收回手准备.png",
+        "stretch_seq/伸懒腰_02_抬手.png",
+        "stretch_seq/伸懒腰_03_双臂开始上举.png",
+        "stretch_seq/伸懒腰_04_双臂半举.png",
+        "stretch_seq/伸懒腰_05_双臂继续上举.png",
+        "stretch_seq/伸懒腰_06_伸展.png",
+        "stretch_seq/伸懒腰_07_伸展顶点.png",
+        "stretch_seq/伸懒腰_08_保持.png",
+        "stretch_seq/伸懒腰_09_双臂开始下落.png",
+        "stretch_seq/伸懒腰_10_双臂下落.png",
+        "stretch_seq/伸懒腰_11_放松.png",
+        "stretch_seq/伸懒腰_12_双手抬向胸前.png",
+        "stretch_seq/伸懒腰_13_手抬至胸前.png",
+        "stretch_seq/伸懒腰_14_手靠近下巴.png"
+      ],
+      "frameHolds": {
+        "clap_seq/击掌_01_双手抬向胸前.png": 720,
+        "clap_seq/击掌_02_胸前合十.png": 1000,
+        "clap_seq/击掌_03_双手分开.png": 520,
+        "clap_seq/击掌_04_胸前击掌.png": 800,
+        "clap_seq/击掌_05_双手放下.png": 920,
+        "cough_seq/咳嗽_01_抬手到嘴边.png": 440,
+        "cough_seq/咳嗽_02_第一次咳嗽.png": 200,
+        "cough_seq/咳嗽_03_第二次咳嗽.png": 480,
+        "cough_seq/咳嗽_04_回气.png": 520,
+        "cough_seq/咳嗽_05_放下手恢复.png": 560,
+        "stretch_seq/伸懒腰_01_收回手准备.png": 200,
+        "stretch_seq/伸懒腰_02_抬手.png": 200,
+        "stretch_seq/伸懒腰_03_双臂开始上举.png": 200,
+        "stretch_seq/伸懒腰_04_双臂半举.png": 200,
+        "stretch_seq/伸懒腰_05_双臂继续上举.png": 200,
+        "stretch_seq/伸懒腰_06_伸展.png": 240,
+        "stretch_seq/伸懒腰_07_伸展顶点.png": 240,
+        "stretch_seq/伸懒腰_08_保持.png": 320,
+        "stretch_seq/伸懒腰_09_双臂开始下落.png": 480,
+        "stretch_seq/伸懒腰_10_双臂下落.png": 600,
+        "stretch_seq/伸懒腰_11_放松.png": 1200,
+        "stretch_seq/伸懒腰_12_双手抬向胸前.png": 600,
+        "stretch_seq/伸懒腰_13_手抬至胸前.png": 400,
+        "stretch_seq/伸懒腰_14_手靠近下巴.png": 640
+      },
+      "durationMs": 11880
+    },
+    {
+      "name": "单人听歌",
+      "manualOnly": false,
+      "frames": [
+        "listen_seq/单人听歌_01_从屏幕下方拿出耳机.png",
+        "listen_seq/单人听歌_02_双手举起双耳机.png",
+        "listen_seq/单人听歌_03_戴左耳耳机.png",
+        "listen_seq/单人听歌_04_戴右耳耳机.png",
+        "listen_seq/单人听歌_05_双耳听歌.png",
+        "listen_seq/单人听歌_05a_闭眼轻晃.png",
+        "listen_seq/单人听歌_05b_闭眼轻点头.png",
+        "listen_seq/单人听歌_05c_闭眼微笑.png",
+        "listen_seq/单人听歌_06_睁眼看向屏幕.png"
+      ],
+      "frameHolds": {
+        "listen_seq/单人听歌_01_从屏幕下方拿出耳机.png": 520,
+        "listen_seq/单人听歌_02_双手举起双耳机.png": 480,
+        "listen_seq/单人听歌_03_戴左耳耳机.png": 560,
+        "listen_seq/单人听歌_04_戴右耳耳机.png": 560,
+        "listen_seq/单人听歌_05_双耳听歌.png": 2200,
+        "listen_seq/单人听歌_05a_闭眼轻晃.png": 2600,
+        "listen_seq/单人听歌_05b_闭眼轻点头.png": 2600,
+        "listen_seq/单人听歌_05c_闭眼微笑.png": 2600,
+        "listen_seq/单人听歌_06_睁眼看向屏幕.png": 520
+      },
+      "durationMs": 12640
+    },
+    {
+      "name": "一起听歌",
+      "manualOnly": true,
+      "frames": [
+        "listen_seq/一起听歌_01_摘下右耳耳机.png",
+        "listen_seq/一起听歌_02_递出右耳耳机.png",
+        "listen_seq/一起听歌_03_右手递出耳机.png",
+        "listen_seq/一起听歌_04_递出后放下右手.png",
+        "listen_seq/一起听歌_05_只戴左耳听歌.png",
+        "listen_seq/一起听歌_05a_闭眼聆听.png",
+        "listen_seq/一起听歌_05b_闭眼轻晃.png",
+        "listen_seq/一起听歌_05c_闭眼浅笑.png",
+        "listen_seq/一起听歌_06_摘下左耳耳机待机.png"
+      ],
+      "frameHolds": {
+        "listen_seq/一起听歌_01_摘下右耳耳机.png": 600,
+        "listen_seq/一起听歌_02_递出右耳耳机.png": 680,
+        "listen_seq/一起听歌_03_右手递出耳机.png": 800,
+        "listen_seq/一起听歌_04_递出后放下右手.png": 600,
+        "listen_seq/一起听歌_05_只戴左耳听歌.png": 2600,
+        "listen_seq/一起听歌_05a_闭眼聆听.png": 2600,
+        "listen_seq/一起听歌_05b_闭眼轻晃.png": 2600,
+        "listen_seq/一起听歌_05c_闭眼浅笑.png": 2600,
+        "listen_seq/一起听歌_06_摘下左耳耳机待机.png": 640
+      },
+      "durationMs": 13720
+    },
+    {
+      "name": "托腮环视",
+      "manualOnly": true,
+      "frames": [
+        "think_circle_seq/托腮环视_01_正右.png",
+        "think_circle_seq/托腮环视_02_右下偏右.png",
+        "think_circle_seq/托腮环视_03_右下.png",
+        "think_circle_seq/托腮环视_04_右下偏下.png",
+        "think_circle_seq/托腮环视_05_正下.png",
+        "think_circle_seq/托腮环视_06_左下偏下.png",
+        "think_circle_seq/托腮环视_07_左下.png",
+        "think_circle_seq/托腮环视_08_左下偏左.png",
+        "think_circle_seq/托腮环视_09_正左.png",
+        "think_circle_seq/托腮环视_10_左上偏左.png",
+        "think_circle_seq/托腮环视_11_左上.png",
+        "think_circle_seq/托腮环视_12_左上偏上.png",
+        "think_circle_seq/托腮环视_13_正上.png",
+        "think_circle_seq/托腮环视_14_右上偏上.png",
+        "think_circle_seq/托腮环视_15_右上.png",
+        "think_circle_seq/托腮环视_16_右上偏右.png"
+      ],
+      "frameMs": 80
+    }
+  ],
+  "idleExpressionFrames": [
+    "01_待机_定妆.png",
+    "02_待机_浅笑.png",
+    "03_待机_垂眸.png",
+    "04_待机_平静.png",
+    "05_待机_文静.png",
+    "think_seq/托腮_04_托腮浅笑.png",
+    "think_seq/托腮_05_托腮平静.png",
+    "think_seq/托腮_06_托腮轻抿.png",
+    "think_seq/托腮_07_托腮垂眸.png",
+    "think_seq/托腮_08_托腮出神.png",
+    "think_seq/托腮_09_托腮歪头.png",
+    "think_seq/托腮_10_托腮轻笑.png",
+    "think_seq/托腮_11_托腮看向一侧.png"
+  ],
+  "gazeReturn": [
+    "think_seq/托腮_02_抬手.png",
+    "think_seq/托腮_03_轻托.png"
+  ],
+  "clickTransitionOut": [
+    "think_seq/托腮_01_手放下.png"
+  ],
+  "clickTransitionBack": [
+    "think_seq/托腮_02_抬手.png",
+    "think_seq/托腮_03_轻托.png"
+  ],
+  "clickPool": [],
+  "idleSwitchMinSeconds": 120,
+  "idleSwitchMaxSeconds": 300,
+  "timings": {
+    "thinkFrameMs": 450,
+    "stretchFrameMs": 650,
+    "startupWaveFrameMs": 450,
+    "startupWaveSingleMs": 2500,
+    "clickHoldMinMs": 2400,
+    "clickHoldMaxMs": 3600,
+    "clickTransitionMs": 380,
+    "idleExpressionMs": 1600,
+    "gazeMinDwellMs": 100,
+    "clickCooldownMs": 1100,
+    "stretchHoldJitterMs": 100,
+    "startupDurationMs": 4500
+  }
+}
